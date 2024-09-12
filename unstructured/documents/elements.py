@@ -445,7 +445,7 @@ class ElementMetadata:
         self.style_name = style_name
 
     def __eq__(self, other: object) -> bool:
-        """Implments equivalence, like meta == other_meta.
+        """Implements equivalence, like meta == other_meta.
 
         All fields at all levels must match. Unpopulated fields are not considered except when
         populated in one and not the other.
