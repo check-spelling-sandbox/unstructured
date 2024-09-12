@@ -401,7 +401,7 @@ def _linear_polyfit_2point(x0: float, x1: float, y0: float, y1: float):
 
 class LayoutDrawer(ABC):
     layout_source: str = "unknown"
-    laytout_dump: dict
+    layout_dump: dict
 
     def __init__(self, layout_dump: dict):
         self.layout_dump = layout_dump
