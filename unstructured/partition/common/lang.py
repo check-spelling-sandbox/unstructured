@@ -324,7 +324,7 @@ def check_language_args(
                 return None
             languages = str_languages.split(TESSERACT_LANGUAGES_SPLITTER)
         # else, remove the extraneous languages.
-        # NOTE (jennings): "auto" should only be used for partitioners OTHER THAN `_pdf` or `_image`
+        # NOTE(jennings): "auto" should only be used for partitioners OTHER THAN `_pdf` or `_image`
         else:
             # define as 'auto' for language detection when partitioning non-pdfs or -images
             languages = ["auto"]
