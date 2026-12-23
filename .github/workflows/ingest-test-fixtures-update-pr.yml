@@ -1,0 +1,13 @@
+name: X ingest-test-fixtures-update-pr.yml
+on:
+  page_build:
+
+jobs:
+  dummy:
+    runs-on: ubuntu-slim
+    if: false
+    steps:
+      - shell: bash
+        run: |
+          : dummy
+
